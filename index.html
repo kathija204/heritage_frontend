@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamil Nadu Heritage Archive</title>
+    <style>
+    :root {
+        --primary: #2c3e50;
+        --accent: #d35400;
+        --bg-color: #f8f9fa;
+        --card-bg: #ffffff;
+        --text-color: #333333;
+    }
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0; padding: 0;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+    }
+    nav {
+        background-color: var(--primary);
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 2rem;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    nav .logo { font-size: 1.5rem; font-weight: bold; color: #f39c12; }
+    nav ul { list-style: none; display: flex; gap: 20px; margin: 0; padding: 0; }
+    nav ul li a { color: white; text-decoration: none; font-weight: 500; }
+    nav ul li a:hover { color: #f39c12; }
+    .hero {
+        background: linear-gradient(rgba(44,62,80,0.8), rgba(44,62,80,0.8)), url('https://images.unsplash.com/photo-1599818814710-c1157c96a583?auto=format&fit=crop&w=1200&q=80');
+        background-size: cover; background-position: center;
+        color: white; text-align: center; padding: 100px 20px;
+    }
+    .hero h1 { font-size: 3rem; margin-bottom: 10px; color: #f39c12; }
+    .btn-primary {
+        display: inline-block; background-color: var(--accent); color: white;
+        padding: 12px 25px; border-radius: 5px; text-decoration: none; font-weight: bold; margin-top: 20px;
+    }
+</style>
+</head>
+<body>                  
+
+    <nav>
+        <div class="logo">🏛️ TN Heritage</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sites.html">Archaeological Sites</a></li>
+            <li><a href="artifacts.html">Artifacts & Add</a></li>
+        </ul>
+
+    </nav>
+
+    <section class="hero">
+        <h1>Discover Tamil Nadu's Ancient Roots</h1>
+        <p>Explore centuries-old civilizations, excavation sites, and historical artifacts from Keeladi, Adichanallur, and beyond.</p>
+        <a href="sites.html" class="btn-primary">Explore Sites Now</a>
+    </section>
+
+</body>
+</html>
